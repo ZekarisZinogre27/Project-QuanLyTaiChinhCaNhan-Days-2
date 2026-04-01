@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Financial Management</title>
+    <link rel="stylesheet" href="../PERSONAL FINANCIAL MANAGEMENT SYSTEM HISTORY/PERSONAL FINANCIAL MANAGEMENT SYSTEM HISTORY.css">
+</head>
+<body>
+    <header class="headPage">
+        <div class="header-container">
+            <div class="title">📒 Tài Chính Cá Nhân K24_Rikkei</div>
+            <div class="account-section">
+                <select>
+                    <option>Tài khoản</option>
+                    <option>Thông tin</option>
+                    <option>Đăng xuất</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-container">
+        <div class="sidebar">
+            <div class="menu-item"><img src="../PERSONAL FINANCIAL MANAGEMENT SYSTEM HOME/Vector.png"> Information</div>
+            <div class="menu-item"><img src="../PERSONAL FINANCIAL MANAGEMENT SYSTEM HOME/Vector (1).png">
+                Category</div>
+            <div class="menu-item active"><img src="../PERSONAL FINANCIAL MANAGEMENT SYSTEM HOME/Vector (2).png">
+                History</div>
+        </div>
+
+        <main class="mainPage">
+            <div class="top-row">
+                <div class="slogan">
+                    <h3>🎯 Kiểm soát chi tiêu thông minh</h3>
+                    <p>Theo dõi ngân sách và thu chi hàng tháng dễ dàng</p>
+                </div>
+            </div>
+
+            <h2 class="page-title">📊 Quản Lý Tài Chính Cá Nhân</h2>
+
+            <div class="moneyRemain">
+                <p>Số tiền còn lại</p>
+                <p class="amount">0 VND</p>
+            </div>
+
+            <div class="month-picker-card">
+                <label>📅 Chọn tháng</label>
+                <input type="month" value="2025-09">
+            </div>
+
+            <div class="transaction-form-card">
+                <input type="number" placeholder="Số tiền" class="input-field">
+                <select class="input-field">
+                    <option disabled selected>Tiền chi tiêu</option>
+                    <option>Tiền đi chơi</option>
+                    <option>Tiền đi học</option>
+                </select>
+                <input type="text" placeholder="Ghi chú" class="input-field">
+                <button class="btn-add-transaction">Thêm</button>
+            </div>
+
+            <div class="history-card">
+                <div class="history-header">
+                    <h3>📋 Lịch sử giao dịch (theo tháng)</h3>
+                    <div class="history-controls">
+                        <select class="filter-select">
+                            <option>Sắp xếp theo giá</option>
+                        </select>
+                        <div class="search-box">
+                            <input type="text" placeholder="tìm nội dung">
+                            <button class="btn-search">🔍</button>
+                        </div>
+                    </div>
+                </div>
+
+                <table class="history-table">
+                    <thead>
+                        <tr>
+                            <th>STT</th>
+                            <th>Category</th>
+                            <th>Budget</th>
+                            <th>Note</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1</td><td>Tiền đi chơi</td><td>2.000 $</td><td>Đi chơi sapa</td><td><img src="./Vector (4).png" alt="Thùng rác"></td></tr>
+                        <tr><td>2</td><td>Tiền đi học</td><td>1.500 $</td><td>Học online</td><td><img src="./Vector (4).png" alt="Thùng rác"></td></tr>
+                        <tr><td>3</td><td>Tiền cà phê</td><td>1.500 $</td><td>Đi uống nước</td><td><img src="./Vector (4).png" alt="Thùng rác"></td></tr>
+                        <tr><td>4</td><td>Tiền cho con</td><td>1.500 $</td><td>Mua bỉm sữa</td><td><img src="./Vector (4).png" alt="Thùng rác"></td></tr>
+                        <tr><td>5</td><td>Tiền ăn</td><td>1.500 $</td><td>Ăn trưa</td><td><img src="./Vector (4).png" alt="Thùng rác"></td></tr>
+                    </tbody>
+                </table>
+
+                <div class="pagination">
+                    <button class="page-node">&larr;</button>
+                    <button class="page-node">1</button>
+                    <button class="page-node">2</button>
+                    <button class="page-node active">3</button>
+                    <button class="page-node">4</button>
+                    <button class="page-node">5</button>
+                    <button class="page-node">6</button>
+                    <button class="page-node">7</button>
+                    <button class="page-node">&rarr;</button>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
